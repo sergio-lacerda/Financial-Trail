@@ -4,38 +4,49 @@
 
 ## 📊 Transforming Financial Data into Insights
 
-Financial Trail is a sample financial data application designed to demonstrate how to consume data from a REST API and transform raw market data into meaningful indicators and visual insights.
+Financial Trail is a financial data application designed to consume stock market data through a REST API and transform raw information into meaningful financial indicators, historical analyses, charts, and visual insights.
 
-The application allows users to input a stock ticker and explore processed financial data through charts and tables.
+Users can search for stock tickers and explore information such as price movements, dividend history, annual dividend payments, and valuation indicators.
+
+## 📖 The Story Behind the Project
+
+The story of Financial Trail began with a personal learning project developed in JavaScript. Its goal was simple: explore how to consume a stock market REST API and present financial data in a more accessible way.
+
+The project eventually caught the attention of **Financial Modeling Prep (FMP)**, whose team contacted me with an invitation to develop a solution using their financial data API.
+
+This opportunity led to the development of Financial Trail, a .NET application that consumes financial market data provided by FMP, processes and organizes it using LINQ and C#, and transforms it into indicators, charts, and analytical insights.
+
+What started as a personal learning exercise evolved into an opportunity to apply my development skills to a practical challenge proposed by an international company.
 
 ## 🌎 About the Project
 
-Financial Trail is a practical example of consuming financial data from an external API, processing it and presenting it through tables, charts, and indicators.
+Financial Trail allows users to explore stock market information by entering a stock ticker. It retrieves financial data from the Financial Modeling Prep (FMP) API, processes the information, and presents it through interactive charts, tables, and financial indicators.
+
+The application brings together different perspectives of a stock's performance, including intraday price movements, historical prices, dividend payments, and valuation metrics, making financial information easier to explore and understand.
 
 ## 🚀 Features
 
-- 📊 Interactive financial charts using Google Charts
-- 📈 Multiple stock market indicators
-- 🔄 Real-time data consumption from external API
-- 🧮 Data transformation using LINQ and Lambda Expressions
-- 🌐 Clean and simple MVC architecture
-- 💡 Focus on data processing and visualization
-- 📊 Available Indicators
+- 📊 Interactive financial charts powered by Google Charts
+- 📈 Stock market indicators and historical analyses
+- 🔄 Stock market data retrieval through the Financial Modeling Prep (FMP) API
+- 🧮 Data processing using LINQ and Lambda Expressions
+- 🌐 ASP.NET Core MVC architecture
+- 📱 Responsive interface built with Bootstrap
 
-Given a stock ticker, the application fetches raw data from the Financial Modeling Prep API and processes it into structured financial insights:
+## 📊 Available Indicators
 
-- 📈 Intraday Indicators
-  - Candlestick chart representing intraday price movements
-- 💰 Dividends History
-  - Table displaying the last 8 dividend payments (date and value)
-- 📅 Dividends by Year
-  - Column chart showing total dividends paid per year (last 10 years)
-- 📉 Historical Prices
-  - Line chart showing daily stock price variation over a selected period (typically 1 year)
-- 📊 P/E Ratio vs Price (5 Years)
-  - Combined chart:
-    -Columns: yearly P/E ratio
-    -Line: average stock price per year
+Enter a stock ticker to retrieve and explore the following financial information:
+
+- 📈 Intraday Price Movements
+  - Candlestick chart showing intraday price variations.
+- 💰 Dividend History
+  - Table displaying the latest 8 dividend payments, including dates and amounts.
+- 📅 Annual Dividends
+  - Column chart showing total dividends paid per year over the last 10 years.
+- 📉 Historical Stock Prices
+  - Line chart showing daily stock price variations over a selected period (typically 1 year).
+- 📊 P/E Ratio vs. Stock Price (5 Years)
+  - Combined chart showing yearly P/E ratios and average stock prices.
 
 ## 🖼️ Screenshots
 <br />
