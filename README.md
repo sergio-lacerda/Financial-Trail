@@ -1,4 +1,4 @@
-![Financial Trail Logo](https://github.com/sergio-lacerda/Financial-Trail/blob/master/Preview/logo.png "Financial Trail Logo")
+![Financial Trail Logo](https://github.com/sergio-lacerda/Financial-Trail/blob/master/Preview/logo.webp "Financial Trail Logo")
 
 # Financial Trail - Indicators For Success
 
